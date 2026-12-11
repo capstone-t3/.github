@@ -2,7 +2,7 @@
 
 # Capstone Team 3
 
-웨어러블 센서와 사건 녹음을 바탕으로 보호자가 아동의 상황을 파악하고 대응에 참고할 수 있도록 돕는 서비스
+웨어러블 센서와 사건 녹음을 바탕으로 보호자가 자폐스펙트럼 아동의 상황을 파악하고 대응에 참고할 수 있도록 돕는 서비스
 
 [Frontend](https://github.com/capstone-t3/Frontend) · [Backend](https://github.com/capstone-t3/Backend) · [AI](https://github.com/capstone-t3/AI)
 
