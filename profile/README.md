@@ -27,7 +27,7 @@
 
 | 저장소 | 주요 기술 | 역할 |
 | --- | --- | --- |
-| [Frontend](https://github.com/capstone-t3/Frontend) | Kotlin | 앱 화면 및 사용자 기능 |
+| [Frontend](https://github.com/capstone-t3/Frontend) | Kotlin, Jetpack Compose, Wear OS | 앱 화면 및 사용자 기능 |
 | [Backend](https://github.com/capstone-t3/Backend) | Java, Spring Boot, MySQL, Redis | 관찰 세션·사건 API, 센서 데이터 수집, 분석 및 가이드 생성 연동 |
 | [AI](https://github.com/capstone-t3/AI) | Python | 센서 데이터 분석 및 감지 모델 |
 
@@ -39,7 +39,7 @@
 
 ## 👥 Team
 
-| AI | BE | FE |
+| AI | BE | AI&FE |
 | :---: | :---: | :---: |
 | <img src="https://github.com/jamsadang.png?size=96" width="80" alt="jamsadang"> | <img src="https://github.com/kimjuyeonstella.png?size=96" width="80" alt="김주연"> | <img src="https://github.com/sjhee21.png?size=96" width="80" alt="소재희"> |
 | [jamsadang](https://github.com/jamsadang) | [김주연](https://github.com/kimjuyeonstella) | [소재희](https://github.com/sjhee21) |
